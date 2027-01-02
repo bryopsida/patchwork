@@ -1,9 +1,9 @@
 dependencies:
 - name: redis
   repository: https://groundhog2k.github.io/helm-charts/
-  version: 0.7.5
+  version: 2.5.6
 - name: psa-restricted-patcher
   repository: https://bryopsida.github.io/psa-restricted-patcher/
   version: 0.10.1
-digest: sha256:c64e7deda91934aeb05376b9329e84ad99e7f7fd0708f7e2a141035c1e14d6ea
-generated: "2023-12-09T04:17:43.47235844Z"
+digest: sha256:18caa6c6c1a5009ff5bf0a3fa082dd842565b984b42c03ba820148715f0c4661
+generated: "2026-12-21T20:42:03.918773765Z"
